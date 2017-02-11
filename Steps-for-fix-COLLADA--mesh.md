@@ -40,6 +40,10 @@ TODO: after triangulating e don't need vcount array anomore, free it, save space
 ## Generate normals if needed
 Working on it
 
+***
+
+Remember that mesh indices are optional! We need to do for non-index case whatever we did for indices.
+
 ## NOTES: 
 - Maybe we can drop some operations by assumptions
 - Maybe users should decide some steps by **hints**, **options**
