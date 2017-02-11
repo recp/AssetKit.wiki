@@ -1,1 +1,1 @@
-Welcome to the assetkit wiki!
+- [Steps-for-fix-COLLADA--mesh](https://github.com/recp/assetkit/wiki/Steps-for-fix-COLLADA--mesh)
