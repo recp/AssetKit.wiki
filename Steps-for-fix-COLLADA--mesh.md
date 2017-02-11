@@ -41,5 +41,5 @@ TODO: after triangulating e don't need vcount array anomore, free it, save space
 Working on it
 
 ## NOTES: 
-- Maybe we can drop some operations by assumtions
+- Maybe we can drop some operations by assumptions
 - Maybe users should decide some steps by **hints**, **options**
