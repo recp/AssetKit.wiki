@@ -39,3 +39,7 @@ TODO: after triangulating e don't need vcount array anomore, free it, save space
 
 ## Generate normals if needed
 Working on it
+
+## NOTES: 
+- Maybe we can drop some operations by assumtions
+- Maybe users should decide some steps by **hints**, **options**
